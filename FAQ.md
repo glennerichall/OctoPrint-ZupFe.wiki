@@ -1,4 +1,3 @@
-# FAQ
 ##  My camera is not showing images in ZupFe
 If your camera is not showing anything in ZupFe
 1. First, try restarting your OctoPrint server.
