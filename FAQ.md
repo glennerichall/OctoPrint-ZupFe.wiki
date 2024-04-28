@@ -1,3 +1,11 @@
+
+## In OctoPrint my printer's profile has a name yet in ZupFe it is still called "unnamed printer"
+You must change it's title in the Appearance settings, under the property Title:
+![image](https://github.com/glennerichall/OctoPrint-ZupFe/assets/2382170/02c3923b-74ef-440a-bf0a-58be5d5fce6a)
+
+
+
+
 ##  My camera is not showing images in ZupFe
 If your camera is not showing anything in ZupFe
 1. First, try restarting your OctoPrint server.
